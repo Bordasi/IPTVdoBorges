@@ -935,6 +935,8 @@ https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Warner.Channel.br" tvg-name="Warner Channel" tvg-logo="https://i.imgur.com/zR0XZG7.png" group-title="# 📺 Canais de Filmes",Warner Channel
 https://net11.sattvgo.com.br/WARNER_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Space Brasil" group-title="# 📺 Canais de Filmes",Space Brasil
+https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="wedotvamor.br" tvg-name="wedotv Amor" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" group-title="# 📺 Canais de Filmes",wedotv Amor
 https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
 #EXTINF:-1 tvg-id="aescravaisaura.br" tvg-name="A Escrava Isaura" tvg-logo="https://i.imgur.com/851wj7w.png" group-title="# 📺 Séries e novelas",A Escrava Isaura
@@ -1259,6 +1261,8 @@ http://200.194.238.229:8383/live/urbankids/playlist.m3u8
 https://xilam-animation-1-fr.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="xtremetv.br" tvg-name="Xtreme TV" tvg-logo="https://clubecanais.com.br/uploads/logos/logo_admin_570_1788994917.png" group-title="# 📺 Infantil e animação",Xtreme TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids" group-title="# 📺 Infantil e animação",Discovery Kids
+https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="63988a50be012600070f5db3" tvg-name="Yu-Gi-Oh" tvg-logo="https://images.pluto.tv/channels/63988a50be012600070f5db3/featuredImage.jpg" group-title="# 📺 Infantil e animação",Yu-Gi-Oh
 https://pluto-proxy.lu-a-png.workers.dev/plu-63988a50be012600070f5db3.m3u8
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="# 📺 Documentários e educação",48 Hours
@@ -1387,6 +1391,14 @@ http://unitvaovivo.ufrgs.br:8080/live.ogg
 http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 #EXTINF:-1 tvg-id="vezatv.br" tvg-name="Veza TV" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FVezaTV_Branco_-_Logo_1_4naHcCE.png" group-title="# 📺 Documentários e educação",Veza TV
 https://vezatv.cdn.cportal.com.br/live/stream.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="# 📺 Documentários e educação",Discovery Channel
+https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Science" group-title="# 📺 Documentários e educação",Discovery Science
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Theater" group-title="# 📺 Documentários e educação",Discovery Theater
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery World" group-title="# 📺 Documentários e educação",Discovery World
+https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="vivaeeduque.br" tvg-name="Viva e Eduque" tvg-logo="https://www.soultv.com.br/api/tv/img?u=logo&v=3&p=%2Fmedia%2Fbrand%2FLogo_VIVAEDUQUE-100x100.png" group-title="# 📺 Documentários e educação",Viva e Eduque
 https://cdn-tiva-video01-logicahost-com-br.soultv.com.br/vivaedeixeviver/vivaedeixeviver/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="# 📺 Variedades e entretenimento",+MaisUm
@@ -1585,9 +1597,11 @@ https://5ad482a77183d.streamlock.net/cleuzaviamorena.com/cleuzaviamorena.com/pla
 https://stmv2.srvif.com/vicaprotv/vicaprotv/playlist.m3u8
 #EXTINF:-1 tvg-id="wheplay.br" tvg-name="WHE Play" tvg-logo="https://images.nxtv.com.br/resize/s3u615APS3pDy0LXzW72aewsoOxGISHvmzrU2iXw.png" group-title="# 📺 Variedades e entretenimento",WHE Play
 https://origin-fast.b-cdn.net/WHE_PLAY/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo" group-title="# 📺 Variedades e entretenimento",Discovery Turbo
+https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="wordingtv.br" tvg-name="WORDING TV" tvg-logo="https://i.imgur.com/C5nMqAf.png" group-title="# 📺 Variedades e entretenimento",WORDING TV
 https://tv02.zas.media:1936/wordingtv/wordingtv/chunklist_w1264551258.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.br" tvg-name="Comedy Central Brasil" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" group-title="# 📺 Comédia",Comedy Central Brasil
+#EXTINF:-1 tvg-id="ComedyCentral.br" tvg-name="Comedy Central" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" group-title="# 📺 Comédia",Comedy Central
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="5f357e91b18f0b00073583d2" tvg-name="Comedy Central Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="# 📺 Comédia",Comedy Central Pluto TV
 https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
@@ -1755,11 +1769,11 @@ https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff.alt1" tvg-name="MTV Biggest Pop (alternativo 1)" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/featuredImage.jpg" group-title="# 📺 Música e rádio",MTV Biggest Pop (alternativo 1)
 https://pluto-proxy.lu-a-png.workers.dev/plu-6047fbdbbb776a0007e7f2ff.m3u8
-#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-name="MTV Classic" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="# 📺 Música e rádio",MTV Classic
+#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-name="MTV!" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="# 📺 Música e rádio",MTV!
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 #EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d.alt1" tvg-name="MTV Classic (alternativo 1)" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="# 📺 Música e rádio",MTV Classic (alternativo 1)
 https://pluto-proxy.lu-a-png.workers.dev/plu-66a01dcb8561260008b0a41d.m3u8
-#EXTINF:-1 tvg-id="MTVRocks.us@BR" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="# 📺 Música e rádio",MTV Rocks
+#EXTINF:-1 tvg-id="MTVRocks.us@BR" tvg-name="MTV! Rocks" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="# 📺 Música e rádio",MTV! Rocks
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
 #EXTINF:-1 tvg-id="MTVRocks.us@BR.alt1" tvg-name="MTV Rocks (alternativo 1)" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/featuredImage.jpg" group-title="# 📺 Música e rádio",MTV Rocks (alternativo 1)
 https://pluto-proxy.lu-a-png.workers.dev/plu-66a01e07d2d50d0008100d6a.m3u8
