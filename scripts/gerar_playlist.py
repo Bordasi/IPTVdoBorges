@@ -19,7 +19,7 @@ def url_publica(valor):
     return valor
 
 def gerar(catalogo):
-    linhas = ["#EXTM3U"]
+    linhas = ['#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/epg.xml"']
     ids, urls = set(), set()
     for fonte in catalogo["fontes"]:
         if fonte.get("status") != "aprovada":
@@ -37,7 +37,13 @@ def gerar(catalogo):
             raise ValueError("Fonte duplicada: " + identificador)
         ids.add(identificador)
         urls.add(url)
-        linhas.extend([f'#EXTINF:-1 tvg-id="{identificador}" group-title="{grupo}",{nome}', url])
+        logo = ""
+        if fonte.get("logo_url"):
+            if fonte.get("logo_autorizada") is not True:
+                raise ValueError("Logo sem aprovação: " + identificador)
+            url_publica(fonte["logo_evidencia_autorizacao"])
+            logo = ' tvg-logo="' + url_publica(fonte["logo_url"]) + '"'
+        linhas.extend([f'#EXTINF:-1 tvg-id="{identificador}" tvg-name="{nome}" group-title="{grupo}"{logo},{nome}', url])
     return "\n".join(linhas) + "\n"
 
 if __name__ == "__main__":
