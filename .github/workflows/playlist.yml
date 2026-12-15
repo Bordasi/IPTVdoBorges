@@ -1,0 +1,56 @@
+name: Geracao e auditoria IPTV
+on:
+  push:
+    branches: [desenvolvimento, main]
+    paths: ['catalogo/**', 'scripts/**', '.github/workflows/playlist.yml']
+  workflow_dispatch:
+    inputs:
+      auditar:
+        description: Consultar fontes oficiais previamente aprovadas
+        type: boolean
+        default: false
+  schedule:
+    - cron: '30 9 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: iptv-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gerar playlist e EPG
+        run: |
+          python scripts/gerar_epg.py
+          python scripts/gerar_playlist.py
+      - name: Validar sintaxe
+        run: |
+          python -m compileall -q scripts
+          python -c "import xml.etree.ElementTree as E; E.parse('epg.xml')"
+      - name: Restaurar historico
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.auditar)
+        uses: actions/cache@v4
+        with:
+          path: relatorios/historico.json
+          key: auditoria-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            auditoria-${{ github.ref_name }}-
+      - name: Auditoria de fontes autorizadas
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.auditar)
+        run: python scripts/auditar_fontes.py
+      - name: Arquivar resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-${{ github.run_id }}
+          path: |
+            IPTVBorges.m3u
+            epg.xml
+            relatorios/*.json
+          retention-days: 30
+          if-no-files-found: error
