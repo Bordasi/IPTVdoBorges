@@ -1,0 +1,115 @@
+name: Atualizar IPTVdoBorges
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/atualizar-iptv.yml'
+      - 'scripts/corrigir_logos.py'
+      - 'scripts/adicionar_canais.py'
+      - 'scripts/novos_canais_autorizados.json'
+      - 'scripts/atualizar_epg.py'
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      reparar_catalogo:
+        description: Corrigir logos e incluir canais autorizados (além do EPG)
+        type: boolean
+        default: true
+concurrency:
+  group: atualizar-iptv-main
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  preparar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Corrigir catalogo e logos
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.reparar_catalogo)
+        run: |
+          set -eu
+          python -m pip install "Pillow>=11.3,<14"
+          python scripts/adicionar_canais.py
+          work=$(mktemp -d)
+          cp IPTVBorges.m3u "$work/atual.m3u"
+          cp scripts/corrigir_logos.py "$work/"
+          (
+            cd "$work"
+            curl --fail --location --max-time 90 --max-filesize 30000000 https://iptv-org.github.io/api/logos.json -o logos-api.json
+            curl --fail --location --max-time 90 --max-filesize 30000000 https://iptv-org.github.io/api/channels.json -o channels-api.json
+            python corrigir_logos.py
+          )
+          cp "$work/entrega/IPTVBorges.m3u" .
+          mkdir -p logos
+          cp "$work"/entrega/logos/*.png logos/
+          cp "$work/entrega/RELATORIO-LOGOS.csv" .
+          mkdir -p publicacao/logos
+          cp "$work"/entrega/logos/*.png publicacao/logos/
+          cp RELATORIO-LOGOS.csv publicacao/
+      - name: Atualizar EPG
+        env:
+          EVENTO: ${{ github.event_name }}
+          REPARAR: ${{ inputs.reparar_catalogo }}
+        run: |
+          set -eu
+          mkdir -p publicacao
+          if [ "$EVENTO" = push ] || [ "$REPARAR" = true ]; then
+            python scripts/atualizar_epg.py --ajustar-playlist
+            cp IPTVBorges.m3u publicacao/
+          else
+            python scripts/atualizar_epg.py
+          fi
+          cp epg.xml RELATORIO-EPG.csv publicacao/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publicacao-iptv
+          path: publicacao/
+          if-no-files-found: error
+          retention-days: 1
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Confirmar base sem alteracoes concorrentes
+        env:
+          BASE: ${{ github.sha }}
+        run: test "$(git rev-parse HEAD)" = "$BASE"
+      - uses: actions/download-artifact@v4
+        with:
+          name: publicacao-iptv
+          path: publicacao
+      - name: Publicar arquivos gerados
+        run: |
+          set -eu
+          cp publicacao/epg.xml publicacao/RELATORIO-EPG.csv .
+          git add -- epg.xml RELATORIO-EPG.csv
+          if [ -f publicacao/IPTVBorges.m3u ]; then
+            cp publicacao/IPTVBorges.m3u .
+            git add -- IPTVBorges.m3u
+          fi
+          if [ -d publicacao/logos ]; then
+            mkdir -p logos
+            cp publicacao/logos/*.png logos/
+            cp publicacao/RELATORIO-LOGOS.csv .
+            git add -- logos RELATORIO-LOGOS.csv
+          fi
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Atualizar logos, canais e EPG IPTVdoBorges"
+            git push origin HEAD:main
+          fi
