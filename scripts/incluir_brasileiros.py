@@ -13,7 +13,7 @@ def norm(n):
  return ''.join(c for c in unicodedata.normalize('NFKD',ALT.sub('',n).casefold()) if c.isalnum() and not unicodedata.combining(c))
 def baixar_logo(u,raiz):
  if not u:return '','logo pendente'
- if urllib.parse.urlsplit(u).hostname not in {'www.lineup.tv.br','canalgoat.com.br'}:raise ValueError('origem de logo nao prevista')
+ if urllib.parse.urlsplit(u).hostname not in {'www.lineup.tv.br','canalgoat.com.br','www.soultv.com.br'}:raise ValueError('origem de logo nao prevista')
  try:
   p=subprocess.run(['curl','-fLsS','--max-time','15','--max-filesize','3000000','--proto','=https','--proto-redir','=https',u],capture_output=True,timeout=18,check=True)
   im=Image.open(io.BytesIO(p.stdout));im.seek(0);im=im.convert('RGBA')

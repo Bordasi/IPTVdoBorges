@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Atualiza o XMLTV a partir de fontes públicas, sem inventar programação."""
-import argparse, collections, copy, csv, datetime as dt, gzip, io, re, subprocess, unicodedata, xml.etree.ElementTree as ET
+import argparse, collections, copy, csv, datetime as dt, gzip, io, json, re, subprocess, unicodedata, xml.etree.ElementTree as ET
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 FONTES = {
     '0': 'https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml.gz',
@@ -30,6 +31,40 @@ def base_id(txt):
 def data_xml(value):
     try: return dt.datetime.strptime(value,'%Y%m%d%H%M%S %z').astimezone(dt.timezone.utc)
     except (ValueError, TypeError): return None
+def fonte_soul(pasta):
+    """Grade oficial pública da Soul TV, somente datas e programas publicados."""
+    try:
+        if pasta: raw=(pasta/'soul.html').read_bytes()
+        else:
+            raw=subprocess.run(['curl','-fLsS','--connect-timeout','10','--max-time','30','--max-filesize','10000000','https://www.soultv.com.br/'],capture_output=True,timeout=35,check=True).stdout
+        m=re.search(rb'<script[^>]*id="ng-state"[^>]*>(.*?)</script>',raw,re.S)
+        if not m:raise ValueError('grade ausente')
+        canais=json.loads(m[1]).get('channels',[])
+        tv=ET.Element('tv')
+        tz=ZoneInfo('America/Sao_Paulo')
+        aliases={'seriesclassic':'CANAL SÉRIES CLASSIC','tvmeio':'Rede Meio Norte'}
+        for c in canais:
+            if c.get('is_premium') or not c.get('schedules') or not c.get('name'):continue
+            ident='soul.'+str(c['id'])
+            ch=ET.SubElement(tv,'channel',{'id':ident})
+            ET.SubElement(ch,'display-name').text=c['name']
+            if normal(c['name']) in aliases:ET.SubElement(ch,'display-name').text=aliases[normal(c['name'])]
+            for p in c['schedules']:
+                try:
+                    inicio=dt.datetime.fromisoformat(p['combine'])
+                    if inicio.tzinfo is None:inicio=inicio.replace(tzinfo=tz)
+                    if inicio.astimezone(tz).date()!=AGORA.astimezone(tz).date():continue
+                    fim=dt.datetime.combine(inicio.date(),dt.time.fromisoformat(p['time_end']),tzinfo=inicio.tzinfo)
+                    if fim<inicio:fim+=dt.timedelta(days=1)
+                    if fim<=inicio or fim-inicio>dt.timedelta(days=1) or not p.get('name'):continue
+                    pr=ET.SubElement(tv,'programme',{'channel':ident,'start':inicio.strftime('%Y%m%d%H%M%S %z'),'stop':fim.strftime('%Y%m%d%H%M%S %z')})
+                    ET.SubElement(pr,'title',{'lang':'pt'}).text=p['name']
+                    if p.get('program_description'):ET.SubElement(pr,'desc',{'lang':'pt'}).text=p['program_description']
+                except (KeyError,TypeError,ValueError):continue
+        if tv.findall('programme'):return tv
+    except Exception as e:print('Fonte Soul TV indisponivel:',type(e).__name__)
+    return None
+
 def fontes_xml(pasta):
     for chave,url in FONTES.items():
         try:
@@ -45,6 +80,8 @@ def fontes_xml(pasta):
             if raiz.tag!='tv':raise ValueError('nao XMLTV')
             yield chave,raiz
         except Exception as e:print('Fonte',chave,'indisponivel:',type(e).__name__)
+    soul=fonte_soul(pasta)
+    if soul is not None:yield 'soul',soul
 def carregar(pasta):
     fontes={}
     for chave,root in fontes_xml(pasta):
