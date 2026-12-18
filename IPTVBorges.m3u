@@ -573,6 +573,18 @@ https://30a-tv.com/feeds/mwaretv/cars.m3u8
 https://30a-tv.com/feeds/mwaretv/tottenham.m3u8
 #EXTINF:-1 tvg-id="worldpokertouremportugues.br" tvg-name="World Poker Tour em Português" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/03cc85fa3f9594c1e0bb2929.png" group-title="# 📺 Esportes",World Poker Tour em Português
 https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/WPT/World_Poker_Tour_BR/World_Poker_Tour.m3u8
+#EXTINF:-1 tvg-id="Cazé TV" tvg-name="CazéTV (Alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/a0c1864a83655d6c180723d0.png" tvg-country="BR" group-title="# 📺 Esportes",CazéTV (Alternativo 2)
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5a9eaefac5584455afb01b50b1bcc619/playlist.m3u8
+#EXTINF:-1 tvg-id="geFast.br" tvg-name="ge FAST (Alternativo 3)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/2473f2bc23ace144589a7fbc.png" tvg-country="BR" group-title="# 📺 Esportes",ge FAST (Alternativo 3)
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0b78b33e42744cf69addf997b9cd4d2e/playlist.m3u8
+#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-name="SFT Combat (Alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d11bee80c9e48ac24962d928.png" tvg-country="BR" group-title="# 📺 Esportes",SFT Combat (Alternativo 1)
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/49a71877481f422f8f469e231e7876b3/playlist.m3u8
+#EXTINF:-1 tvg-id="65a6818c7bdc8d0008457b21" tvg-name="RACER Brasil (Alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/3fe7bec31d2fe833b5a3d488.png" tvg-country="BR" group-title="# 📺 Esportes",RACER Brasil (Alternativo 2)
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist/amg16379-sports7fast-mavtvbrasil-tclus/playlist.m3u8
+#EXTINF:-1 tvg-id="Woohoo.br" tvg-name="WooHoo (Alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/26586a4c3e1b0fa497cbc2ec.png" tvg-country="BR" group-title="# 📺 Esportes",WooHoo (Alternativo 1)
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
+#EXTINF:-1 tvg-id="borges.br.canalgoat" tvg-name="Canal GOAT" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/1373f5545a9e922e14a80ade.png" tvg-country="BR" group-title="# 📺 Esportes",Canal GOAT
+https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
 #EXTINF:-1 tvg-id="AlabamaWeatherNetwork.us" tvg-name="Alabama Weather Network" tvg-logo="logos/AlabamaWeatherNetwork_us.png" group-title="# 📺 Notícias",Alabama Weather Network
 https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BLOOMBERG TV" tvg-name="Bloomberg TV" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/c79d0dad71dce64ee487e3d4.png" group-title="# 📺 Notícias",Bloomberg TV
@@ -957,6 +969,14 @@ https://30a-tv.com/feeds/vidaa/aicreatortv.m3u8
 https://rpn.bozztv.com/dvrfl04/itv04020/index.m3u8
 #EXTINF:-1 tvg-id="wedotvamor.br" tvg-name="wedotv Amor" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d829090cc5270e33cb491438.png" group-title="# 📺 Canais de Filmes",wedotv Amor
 https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
+#EXTINF:-1 tvg-id="borges.br.filmeliertvpaixao" tvg-name="Filmelier TV Paixão" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/fa5b8e0e0ed119067e98fe29.png" tvg-country="BR" group-title="# 📺 Canais de Filmes",Filmelier TV Paixão
+https://amg00740-sofa-amg00740c17-lg-br-8613.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-filmeliertvpaixao-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-id="borges.br.filmeliertvesperanca" tvg-name="Filmelier TV Esperança" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/3b02445b620051e7f04767f1.png" tvg-country="BR" group-title="# 📺 Canais de Filmes",Filmelier TV Esperança
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SofaDigital/FilmelierEsperanca_BR/FilmelierEsperanca.m3u8
+#EXTINF:-1 tvg-id="borges.br.filmeliertvvidareal" tvg-name="Filmelier TV Vida Real" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d442167c9e23a1f8b2475489.png" tvg-country="BR" group-title="# 📺 Canais de Filmes",Filmelier TV Vida Real
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8
+#EXTINF:-1 tvg-id="borges.br.adrenalinapuratvhalloween" tvg-name="Adrenalina Pura TV Halloween" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/f59ac749f976bcf33c12e4bc.png" tvg-country="BR" group-title="# 📺 Canais de Filmes",Adrenalina Pura TV Halloween
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/61d31f5ea0524ab392ddf5c3ea37d678/playlist.m3u8
 #EXTINF:-1 tvg-id="aescravaisaura.br" tvg-name="A Escrava Isaura" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/5a465ca30d6887143fe4f1cd.png" group-title="# 📺 Séries e novelas",A Escrava Isaura
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/A_Escrava_Isaura_BR/A_Escrava_Isaura.m3u8
 #EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-name="A Feiticeira" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/8ff4f3ea5b2f51cbf44eb41e.png" group-title="# 📺 Séries e novelas",A Feiticeira
@@ -1663,6 +1683,8 @@ https://pluto-proxy.lu-a-png.workers.dev/plu-5f515ebac01c0f00080e8439.m3u8
 https://30a-tv.com/feeds/vidaa/funnyvideos.m3u8
 #EXTINF:-1 tvg-id="6adb6eaf42f9ce5973b8945f" tvg-name="Todo Mundo Odeia o Chris" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/00a800cebbd681ea8973a340.png" group-title="# 📺 Comédia",Todo Mundo Odeia o Chris
 https://pluto-proxy.lu-a-png.workers.dev/plu-6adb6eaf42f9ce5973b8945f.m3u8
+#EXTINF:-1 tvg-id="69440d0611f6c6384ab78306" tvg-name="PORTATV (Alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/68f83a4e2197fb8bfde5439c.png" tvg-country="BR" group-title="# 📺 Comédia",PORTATV (Alternativo 2)
+https://amg00740-sofa-amg00740c22-tcl-br-9741.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-name="A Caçadora de Relíquias" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/6c1a63591919f8741159d106.png" group-title="# 📺 Estilo de vida e gastronomia",A Caçadora de Relíquias
 https://pluto-proxy.lu-a-png.workers.dev/plu-67e59a6557487a8b7fe73e23.m3u8
 #EXTINF:-1 tvg-id="69fca7fadf0b6d462c0a0ac3" tvg-name="Acumuladores Obsessivos" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/0bbc8d1d02d17a201838eef4.png" group-title="# 📺 Estilo de vida e gastronomia",Acumuladores Obsessivos
@@ -2133,6 +2155,14 @@ https://30a-tv.com/feeds/mwaretv/nothingscripted.m3u8
 https://30a-tv.com/feeds/mwaretv/answers.m3u8
 #EXTINF:-1 tvg-id="30A.paltrowitz.us" tvg-name="Paltrowitz Podcast" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/1b850c7b7f2cdecd7d758b7e.png" group-title="# 📺 Podcasts",Paltrowitz Podcast [EN]
 https://30a-tv.com/feeds/mwaretv/paltrowitz.m3u8
+#EXTINF:-1 tvg-id="flowtv.br" tvg-name="Flow TV (Alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/43431728f7676d495cf7980d.png" tvg-country="BR" group-title="# 📺 Podcasts",Flow TV (Alternativo 1)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16176
+#EXTINF:-1 tvg-id="diatv.br" tvg-name="Dia TV (Alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/96db5041de54694739a03159.png" tvg-country="BR" group-title="# 📺 Podcasts",Dia TV (Alternativo 1)
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/DiaEstudio/Dia_TV_BR/Dia_TV.m3u8
+#EXTINF:-1 tvg-id="wheplay.br" tvg-name="WHE Play (Alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/aecf5cf80121665f3d9a4f3c.png" tvg-country="BR" group-title="# 📺 Podcasts",WHE Play (Alternativo 1)
+https://cc-codg0y3nex6h2.akamaized.net/ogc/whepl/whepl.m3u8
+#EXTINF:-1 tvg-id="borges.br.manualdomundo" tvg-name="Manual do Mundo" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/b3f25a6da9ad41e9226ceb54.png" tvg-country="BR" group-title="# 📺 Podcasts",Manual do Mundo
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Offgrid/Manual_do_Mundo_BR/Manual_do_Mundo.m3u8
 #EXTINF:-1 tvg-name="A Casa da Armadilha" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1sUHYBO8heFYs0ni1bE8K3ioFq.jpg" group-title="$ 🎥 Lançamentos",A Casa da Armadilha
 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/124.mp4
 #EXTINF:-1 tvg-name="A Carta de Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kU9HRH9WLoFc6GQNyYsNzkaVns2.jpg" group-title="$ 🎥 Lançamentos",A Carta de Natal

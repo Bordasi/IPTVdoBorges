@@ -78007,11 +78007,6 @@ Vamos contar os amigos restantes na cama?</desc>
     <category lang="pt">Séries</category>
     <category lang="pt">Policial</category>
   </programme>
-  <programme start="20261218060000 -0300" stop="20261218061600 -0300" channel="AandE.br">
-    <title lang="pt">Rota: A Polícia de Elite</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Policial</category>
-  </programme>
   <programme start="20261218061600 -0300" stop="20261218064000 -0300" channel="AandE.br">
     <title lang="pt">Clientes Em Guerra</title>
     <category lang="pt">Séries</category>
@@ -83972,11 +83967,6 @@ Vamos contar os amigos restantes na cama?</desc>
       <value>[L]</value>
     </rating>
   </programme>
-  <programme start="20261218060000 -0300" stop="20261218061100 -0300" channel="CartoonNetwork.br">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil</category>
-    <category lang="pt">Desenho</category>
-  </programme>
   <programme start="20261218061100 -0300" stop="20261218062300 -0300" channel="CartoonNetwork.br">
     <title lang="pt">Ursos Sem Curso</title>
     <category lang="pt">Infantil</category>
@@ -85741,11 +85731,6 @@ Vamos contar os amigos restantes na cama?</desc>
     <category>Movie</category>
     <category>Supernatural Horror</category>
     <category>Horror</category>
-  </programme>
-  <programme start="20261218060000 -0300" stop="20261218061200 -0300" channel="Cinemax.br">
-    <title lang="pt">Hollywood One On One 2026</title>
-    <category lang="pt">Variedades</category>
-    <category lang="pt">Entrevista</category>
   </programme>
   <programme start="20261218061200 -0300" stop="20261218064200 -0300" channel="Cinemax.br">
     <title lang="pt">A Novíssima Roupa do Imperador</title>
@@ -89111,17 +89096,6 @@ Vamos contar os amigos restantes na cama?</desc>
     <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261218084100 +0000" stop="20261218091200 +0000" channel="FilmRiseClassicTV.us">
-    <title lang="en">The Beverly Hillbillies</title>
-    <sub-title lang="en">Jethro's First Love</sub-title>
-    <desc lang="en">Jethro wastes no time in finding a girlfriend after a talk with Jed.</desc>
-    <category lang="en">Classic tv</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/e728b1aa-cead-4f4b-a0f3-82e65db168e4/FilmRise_ClassicTV_ChannelTile_1920x1080.jpg" />
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <rating system="US">
-      <value>TV-G</value>
     </rating>
   </programme>
   <programme start="20261218091200 +0000" stop="20261218094400 +0000" channel="FilmRiseClassicTV.us">
@@ -105128,17 +105102,6 @@ Vamos contar os amigos restantes na cama?</desc>
       <value>M3</value>
     </rating>
   </programme>
-  <programme start="20261218090200 +0000" stop="20261218091400 +0000" channel="RTP2.pt">
-    <title lang="pt">Ernest e Celestine</title>
-    <desc lang="pt">Ernest é um urso muito grande e Celestine uma ratinha pequenina. Juntos vão viver muitas aventuras e demonstrar que não existem amizades improváveis. Baseada nos livros de Gabrielle Vincent, uma série que destaca a generosidade, a inventividade e a fantasia.</desc>
-    <date>2019</date>
-    <category lang="pt">Animação</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2F93567cf8db8040aaa11bd83b22690acc&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
-    <episode-num system="onscreen">S2 E9</episode-num>
-    <rating system="Imdb">
-      <value>M3</value>
-    </rating>
-  </programme>
   <programme start="20261218091400 +0000" stop="20261218092600 +0000" channel="RTP2.pt">
     <title lang="pt">Os Smurfs</title>
     <desc lang="pt">A diversão está de volta com os Smurfs! Entre novas Smurfies, vilões inesperados e criaturas mágicas, o dia a dia da aldeia transforma-se numa aventura cheia de humor, surpresas e muita confusão. Com Gargamel sempre à espreita, os nossos pequenos heróis terão de estar preparados para tudo!</desc>
@@ -115508,19 +115471,6 @@ Vamos contar os amigos restantes na cama?</desc>
     <category lang="pt">Variedades</category>
     <category lang="pt">Diversos</category>
   </programme>
-  <programme channel="RedeBrasil.br" start="20261218090000 +0000" stop="20261218091500 +0000">
-    <title lang="zh">MuQiLing</title>
-    <desc lang="pt">Um menino é teletransportado para a Ilha da Sombra Verde e lá forma aliança com dois MuQiLing.</desc>
-    <category lang="zh">Anime</category>
-    <category lang="zh">Children</category>
-    <category lang="zh">Adventure</category>
-    <category lang="zh">Fantasy</category>
-    <category lang="zh">Action</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18884449_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
   <programme channel="RedeBrasil.br" start="20261218091500 +0000" stop="20261218093500 +0000">
     <title lang="es">Bob Esponja</title>
     <desc lang="pt">Uma esponja-do-mar chamada Bob Esponja Calça Quadrada mora com seu caracol de estimação na Fenda do Biquíni, no fundo do oceano. Bob trabalha no Siri Cascudo e, nas horas vagas, vive arrumando confusões com seu melhor amigo, a estrela-do-mar Patrick.</desc>
@@ -118415,19 +118365,6 @@ Vamos contar os amigos restantes na cama?</desc>
       <value>10</value>
     </rating>
   </programme>
-  <programme channel="RedeBrasil.br.alt1" start="20261218090000 +0000" stop="20261218091500 +0000">
-    <title lang="zh">MuQiLing</title>
-    <desc lang="pt">Um menino é teletransportado para a Ilha da Sombra Verde e lá forma aliança com dois MuQiLing.</desc>
-    <category lang="zh">Anime</category>
-    <category lang="zh">Children</category>
-    <category lang="zh">Adventure</category>
-    <category lang="zh">Fantasy</category>
-    <category lang="zh">Action</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18884449_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
-    </rating>
-  </programme>
   <programme channel="RedeBrasil.br.alt1" start="20261218091500 +0000" stop="20261218093500 +0000">
     <title lang="es">Bob Esponja</title>
     <desc lang="pt">Uma esponja-do-mar chamada Bob Esponja Calça Quadrada mora com seu caracol de estimação na Fenda do Biquíni, no fundo do oceano. Bob trabalha no Siri Cascudo e, nas horas vagas, vive arrumando confusões com seu melhor amigo, a estrela-do-mar Patrick.</desc>
@@ -121320,19 +121257,6 @@ Vamos contar os amigos restantes na cama?</desc>
     <icon src="http://dtil.tmsimg.com/assets/p423536_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />  <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>10</value>
-    </rating>
-  </programme>
-  <programme channel="RedeBrasil.br.alt2" start="20261218090000 +0000" stop="20261218091500 +0000">
-    <title lang="zh">MuQiLing</title>
-    <desc lang="pt">Um menino é teletransportado para a Ilha da Sombra Verde e lá forma aliança com dois MuQiLing.</desc>
-    <category lang="zh">Anime</category>
-    <category lang="zh">Children</category>
-    <category lang="zh">Adventure</category>
-    <category lang="zh">Fantasy</category>
-    <category lang="zh">Action</category>
-    <icon src="http://dtil.tmsimg.com/assets/p18884449_b_h10_aa.jpg?w=960&amp;h=540" />
-    <previously-shown />  <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>AL</value>
     </rating>
   </programme>
   <programme channel="RedeBrasil.br.alt2" start="20261218091500 +0000" stop="20261218093500 +0000">
@@ -158607,14 +158531,6 @@ realizadas a partir do estudo de suas obras.</desc>
     <category>Children</category>
     <category>Series</category>
   </programme>
-  <programme start="20261218060000 -0300" stop="20261218061459 -0300" channel="malhacao-fast">
-    <title lang="pt">Malhação - 1998</title>
-    <desc lang="pt">Puruca e Isa se aproximam. Alice e Bruno discordam a respeito da sociedade profissional. Isa coloca em prática seu plano para conquistar Escova. Bruno entra nos boxes escondido.</desc>
-    <length units="minutes">14</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
   <programme start="20261218061500 -0300" stop="20261218062959 -0300" channel="malhacao-fast">
     <title lang="pt">Malhação - 1998</title>
     <desc lang="pt">Alice vive um dilema no trabalho. Escova fica cada vez mais interessado por sua admiradora secreta. Barrão tenta descobrir o que há de errado com Cacau. Milton busca por Gafanhoto.</desc>
@@ -159871,14 +159787,6 @@ realizadas a partir do estudo de suas obras.</desc>
       <value>[10]</value>
     </rating>
   </programme>
-  <programme start="20261218060000 -0300" stop="20261218061459 -0300" channel="malhacao-fast.alt1">
-    <title lang="pt">Malhação - 1998</title>
-    <desc lang="pt">Puruca e Isa se aproximam. Alice e Bruno discordam a respeito da sociedade profissional. Isa coloca em prática seu plano para conquistar Escova. Bruno entra nos boxes escondido.</desc>
-    <length units="minutes">14</length>
-    <rating system="Brazil">
-      <value>[L]</value>
-    </rating>
-  </programme>
   <programme start="20261218061500 -0300" stop="20261218062959 -0300" channel="malhacao-fast.alt1">
     <title lang="pt">Malhação - 1998</title>
     <desc lang="pt">Alice vive um dilema no trabalho. Escova fica cada vez mais interessado por sua admiradora secreta. Barrão tenta descobrir o que há de errado com Cacau. Milton busca por Gafanhoto.</desc>
@@ -161133,15 +161041,6 @@ realizadas a partir do estudo de suas obras.</desc>
     <episode-num system="xmltv_ns">16.173.</episode-num>
     <rating system="Brazil">
       <value>[10]</value>
-    </rating>
-  </programme>
-  <programme start="20261218060000 -0300" stop="20261218061359 -0300" channel="receitas-fast">
-    <title lang="pt">Sabor &amp; Luz</title>
-    <desc lang="pt">Ser vegano custa caro? veganos têm deficiência de nutrientes? a nova geração de criadores de conteúdo focados em veganismo está aí para desmistificar cada uma dessas crenças. Vamos trazer receitas e bate-papos inspiradores à luz das abordagens atuais sobre essa forma de viver. A cada episódio, a chef samanta luz recebe um convidado para preparar receitas práticas, acessíveis e criativas sob diferentes vieses, de acordo com a especialidade de cada um. Exemplos de convidados: hana khalil, gabi depretas, carla candance, imagina vegan, karen jonz, rolê de vegano, sapa vegana, luisa motta e outros..</desc>
-    <length units="minutes">13</length>
-    <episode-num system="xmltv_ns">..</episode-num>
-    <rating system="Brazil">
-      <value>[L]</value>
     </rating>
   </programme>
   <programme start="20261218061400 -0300" stop="20261218062859 -0300" channel="receitas-fast">
@@ -162764,14 +162663,6 @@ EM 2022, O "SE VIRA AÍ" VOLTA COM CENÁRIO REPAGINADO E NOVOS QUADROS, EM 10 EP
 </desc>
     <length units="minutes">189</length>
     <category lang="en">live broadcast</category>
-  </programme>
-  <programme start="20261218042000 -0300" stop="20261218061959 -0300" channel="sportv-3">
-    <title lang="pt">VT - Diamond League: 15ª Etapa - Dia 1</title>
-    <sub-title lang="pt">Bruxelas, Bélgica</sub-title>
-    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
-    <length units="minutes">119</length>
-    <category lang="en">sports (general)</category>
-    <previously-shown />
   </programme>
   <programme start="20261218062000 -0300" stop="20261218082959 -0300" channel="sportv-3">
     <title lang="pt">VT - Diamond League: 15ª Etapa - Dia 2</title>
