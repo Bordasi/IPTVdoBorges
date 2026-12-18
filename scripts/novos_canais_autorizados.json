@@ -1,0 +1,157 @@
+[
+  {
+    "group": "30atv",
+    "id": "fishingoffshore",
+    "name": "Fishing Offshore",
+    "url": "https://30a-tv.com/feeds/mwaretv/fishingoffshore.m3u8",
+    "logo": "https://30a-tv.com/wp-content/uploads/2019/03/darcizzle-channek-logo.jpg",
+    "categoria": "Esportes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "golf",
+    "name": "Golf Kingdom",
+    "url": "https://30a-tv.com/feeds/mwaretv/golf.m3u8",
+    "logo": "https://30a-tv.com/30a/wp-content/uploads/2026/02/golf-kingdom-logo-360x203-1.png",
+    "categoria": "Esportes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "30atvmovies",
+    "name": "30ATV Retro Movies",
+    "url": "https://30a-tv.com/feeds/mwaretv/30atvmovies.m3u8",
+    "logo": "https://30a-tv.com/wp-content/uploads/2024/03/30atv-movies-logo-360x203-1.png",
+    "categoria": "Canais de Filmes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "30atvmovies2",
+    "name": "30ATV Movies Channel 2",
+    "url": "https://30a-tv.com/feeds/mwaretv/30atvmovies2.m3u8",
+    "logo": "https://30a-tv.com/30a/wp-content/uploads/2026/02/30atv-movies-channel-2-icon-1.png",
+    "categoria": "Canais de Filmes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "cars",
+    "name": "We Love Cars",
+    "url": "https://30a-tv.com/feeds/mwaretv/cars.m3u8",
+    "logo": "https://30a-tv.com/30a/wp-content/uploads/2026/02/we_love_cars_logo_newV2-copy.png",
+    "categoria": "Esportes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "tottenham",
+    "name": "Tottenham",
+    "url": "https://30a-tv.com/feeds/mwaretv/tottenham.m3u8",
+    "logo": "",
+    "categoria": "Esportes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "luxelife",
+    "name": "Luxe Life Discovered",
+    "url": "https://30a-tv.com/feeds/mwaretv/luxelife.m3u8",
+    "logo": "https://30a-tv.com/30a/wp-content/uploads/2023/07/lux-1024-amazon.png",
+    "categoria": "Podcasts",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "nothingscripted",
+    "name": "Nothing Scripted",
+    "url": "https://30a-tv.com/feeds/mwaretv/nothingscripted.m3u8",
+    "logo": "https://30a-tv.com/wp-content/uploads/2019/03/nothing-scripted-Channel.jpg",
+    "categoria": "Podcasts",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "answers",
+    "name": "Answers That Count",
+    "url": "https://30a-tv.com/feeds/mwaretv/answers.m3u8",
+    "logo": "https://30a-tv.com/wp-content/uploads/2020/07/answers-logotransparent1.png",
+    "categoria": "Podcasts",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "funnyvideos",
+    "name": "30ATV Funny Videos",
+    "url": "https://30a-tv.com/feeds/vidaa/funnyvideos.m3u8",
+    "logo": "https://30a-tv.com/wp-content/uploads/2024/03/30atv-funny-videos-logo-360x203-1.png",
+    "categoria": "Comédia",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "paltrowitz",
+    "name": "Paltrowitz Podcast",
+    "url": "https://30a-tv.com/feeds/mwaretv/paltrowitz.m3u8",
+    "logo": "https://30a-tv.com/30a/wp-content/uploads/2023/08/paltro-Logo-Square.png",
+    "categoria": "Podcasts",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "scifi",
+    "name": "Sci-Fi Classics",
+    "url": "https://30a-tv.com/feeds/vidaa/scifi.m3u8",
+    "logo": "",
+    "categoria": "Canais de Filmes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "group": "30atv",
+    "id": "aicreatortv",
+    "name": "AI Creator TV",
+    "url": "https://30a-tv.com/feeds/vidaa/aicreatortv.m3u8",
+    "logo": "",
+    "categoria": "Canais de Filmes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  },
+  {
+    "id": "true-scifihorror",
+    "name": "SciFi Horror Classics",
+    "url": "https://rpn.bozztv.com/dvrfl04/itv04020/index.m3u8",
+    "logo": "https://30a-tv.com/wp-content/plugins/30atv-multiview/logos/scifi-horror.webp",
+    "generic_logo": false,
+    "group": "truetvplus",
+    "categoria": "Canais de Filmes",
+    "idioma": "EN",
+    "fonte": "https://30a-tv.com/m3u8-channels/",
+    "status": "manifesto e segmento acessiveis"
+  }
+]

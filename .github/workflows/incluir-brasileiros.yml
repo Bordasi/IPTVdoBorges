@@ -1,0 +1,76 @@
+name: Incluir canais brasileiros verificados
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/incluir-brasileiros.yml'
+      - 'scripts/incluir_brasileiros.py'
+      - 'scripts/canais_brasileiros.json'
+  workflow_dispatch:
+concurrency:
+  group: atualizar-iptv-main
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  preparar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Incluir canais e logos sem alterar registros anteriores
+        run: |
+          python -m pip install "Pillow>=11.3,<14"
+          python scripts/incluir_brasileiros.py
+          mkdir -p publicacao/logos
+          cp IPTVBorges.m3u RELATORIO-CANAIS-BRASILEIROS.csv publicacao/
+          git ls-files --others --exclude-standard -- logos | while IFS= read -r arquivo; do
+            cp "$arquivo" publicacao/logos/
+          done
+      - name: Atualizar guia de programacao
+        run: |
+          python scripts/atualizar_epg.py
+          cp epg.xml RELATORIO-EPG.csv publicacao/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brasileiros-verificados
+          path: publicacao/
+          retention-days: 1
+          if-no-files-found: error
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verificar base
+        env:
+          BASE: ${{ github.sha }}
+        run: test "$(git rev-parse HEAD)" = "$BASE"
+      - uses: actions/download-artifact@v4
+        with:
+          name: brasileiros-verificados
+          path: publicacao
+      - name: Publicar playlist, relatorio e EPG
+        run: |
+          set -eu
+          cp publicacao/IPTVBorges.m3u publicacao/RELATORIO-CANAIS-BRASILEIROS.csv publicacao/epg.xml publicacao/RELATORIO-EPG.csv .
+          if [ -d publicacao/logos ]; then
+            find publicacao/logos -maxdepth 1 -name '*.png' -exec cp {} logos/ \;
+          fi
+          git add -- IPTVBorges.m3u RELATORIO-CANAIS-BRASILEIROS.csv epg.xml RELATORIO-EPG.csv logos
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Incluir canais brasileiros verificados preservando playlist'
+            git push origin HEAD:main
+          fi
