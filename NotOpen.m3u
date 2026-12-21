@@ -32,6 +32,9 @@ https://s.oxax.tv/IuTu-KDM2aOoXNLKyJGRfw/6/1797634838/index.m3u8
 https://s.oxax.tv/WeVxd1ZaBJ2huoT6dj48FA/6/1797635338/index.m3u8
 #EXTINF:-1,Playboy TV SD
 https://tvcdnpotok.com/ITFyW64Fmdi1B3p-f9sf2A/6/1797632353/index.m3u8
+#EXTINF:-1,Playboy TV SD1
+https://s.oxax.tv/-Xk17sATXst2EJAosLh5ow/6/1797868592/index.m3u8
+
 
 #EXTINF:-1,Private HD SD
 https://tvcdnpotok.com/56-TeJwTXtqLbCMLV2bv3Q/11/1797632677/index.m3u8
@@ -51,10 +54,13 @@ http://45.87.172.19:85/PrivateTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/PRIVATE_TV.png/revision/latest/scale-to-width-down/240?cb=20150315153455" group-title="ADULTO - PREMIUM",Private,https://s.oxax.tv/HB4LTFb2dGvpwXc8By9KyQ/11/1797634416/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/PRIVATE_TV.png/revision/latest/scale-to-width-down/240?cb=20150315153455" group-title="ADULTO - PREMIUM",Private,https://s.oxax.tv/HB4LTFb2dGvpwXc8By9KyQ/11/1797634416/index.m3u8  
 
+#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="Взрослые", Brazzers TV Europe
+#EXTVLCOPT:http-user-agent=SmartTV
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" tvg-id="no_epg_xxx" group-title="Взрослые", Reality Kings TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-
 
 #EXTINF:-1 tvg-id="babes-tv" group-title="Взрослые",Babes TV
 #EXTVLCOPT:http-user-agent=SmartTV
@@ -75,9 +81,6 @@ http://45.87.172.19:85/SuperOne_HD/index.m3u8
 #EXTVLCOPT:http-user-agent=Wink
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="Взрослые", Brazzers TV Europe
-#EXTVLCOPT:http-user-agent=SmartTV
-http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="dorcel" group-title="Взрослые", Dorcel TV HD
 #EXTVLCOPT:http-user-agent=SmartTV
