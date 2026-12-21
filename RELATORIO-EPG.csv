@@ -43,7 +43,7 @@ Cultura Pará (alternativo 1);# 📺 TV regional e afiliadas;CulturaPara.br.alt1
 Cultura Pará (alternativo 2);# 📺 TV regional e afiliadas;CulturaPara.br.alt2;sem grade confirmada;;;
 Fala Litoral;# 📺 TV regional e afiliadas;FalaLitoral.br;sem grade confirmada;;;
 Fala Litoral (alternativo 1);# 📺 TV regional e afiliadas;FalaLitoral.br.alt1;sem grade confirmada;;;
-Globo ES;# 📺 TV regional e afiliadas;tv-globo;associado;3;tv-globo;ID exato
+Globo ES;# 📺 TV regional e afiliadas;tv-globo;sem grade confirmada;;;
 Globo RJ;# 📺 TV regional e afiliadas;Globorj.br;sem grade confirmada;;;
 Globo SP;# 📺 TV regional e afiliadas;Globosp.br;sem grade confirmada;;;
 Globo SP (alternativo 1);# 📺 TV regional e afiliadas;Globosp.br.alt1;sem grade confirmada;;;
@@ -84,7 +84,7 @@ SBT Interior;# 📺 TV regional e afiliadas;SBTInterior.br;sem grade confirmada;
 SBT Nova Mutum;# 📺 TV regional e afiliadas;SBTNovaMutum.br;sem grade confirmada;;;
 SBT Rondonópolis;# 📺 TV regional e afiliadas;SBTRondonopolis.br;sem grade confirmada;;;
 SBT SP;# 📺 TV regional e afiliadas;SBT São Paulo;sem grade confirmada;;;
-SBT TV Guajará (PA);# 📺 TV regional e afiliadas;SBT;associado;3;SBT;ID exato
+SBT TV Guajará (PA);# 📺 TV regional e afiliadas;SBT;associado;6;SBT.br;ID exato
 Sertão TV;# 📺 TV regional e afiliadas;SertaoTV.br;sem grade confirmada;;;
 SIC TV;# 📺 TV regional e afiliadas;SICTV.br;sem grade confirmada;;;
 Spark TV;# 📺 TV regional e afiliadas;sparktv.br;sem grade confirmada;;;
@@ -223,11 +223,11 @@ CazéTV (alternativo 1);# 📺 Esportes;Cazé TV.alt1;sem grade confirmada;;;
 CBS Sports Golazo Network;# 📺 Esportes;CBSSportsGolazoNetwork.us;sem grade confirmada;;;
 Desimpedidos;# 📺 Esportes;desimpedidos.br;sem grade confirmada;;;
 Desimpedidos FHD;# 📺 Esportes;desimpedidosfhd.br;sem grade confirmada;;;
-ESPN;# 📺 Esportes;ESPN;associado;3;ESPN;ID exato
-ESPN 2;# 📺 Esportes;ESPN 2;associado;3;ESPN 2;ID exato
-ESPN 3;# 📺 Esportes;ESPN 3;associado;3;ESPN 3;ID exato
-ESPN 4;# 📺 Esportes;ESPN 4;associado;3;ESPN 4;ID exato
-ESPN 4 (alternativo 1);# 📺 Esportes;ESPN 4.alt1;associado;3;ESPN 4;ID exato
+ESPN;# 📺 Esportes;ESPN;associado;7;ESPN.br;ID exato
+ESPN 2;# 📺 Esportes;ESPN 2;associado;7;ESPN.2.br;ID exato
+ESPN 3;# 📺 Esportes;ESPN 3;associado;6;ESPN.3.br;ID exato
+ESPN 4;# 📺 Esportes;ESPN 4;associado;6;ESPN.4.br;ID exato
+ESPN 4 (alternativo 1);# 📺 Esportes;ESPN 4.alt1;associado;6;ESPN.4.br;ID exato
 FIFA+;# 📺 Esportes;66997e8d3a4ad20008e50be9;associado;0;66997e8d3a4ad20008e50be9;ID Pluto na URL
 FIFA+ Português;# 📺 Esportes;FIFAPlus.uk@Portuguese;sem grade confirmada;;;
 FMTV;# 📺 Esportes;fmtv.br;sem grade confirmada;;;
@@ -253,11 +253,11 @@ PlayTV Horse (alternativo 1);# 📺 Esportes;playtvhorse.br.alt1;sem grade confi
 Pluto TV Esportes;# 📺 Esportes;5f32d2db0af67400077f29c4;associado;0;5f32d2db0af67400077f29c4;ID Pluto na URL
 Pluto TV Turbo;# 📺 Esportes;6014761dfb91870008ea6463;associado;0;6014761dfb91870008ea6463;ID Pluto na URL
 Pluto UFC;# 📺 Esportes;69a20556814d27f4ae630a92;associado;0;69a20556814d27f4ae630a92;ID Pluto na URL
-Premiere 2;# 📺 Esportes;PREMIERE 2 HD;associado;3;PREMIERE 2 HD;ID exato
-Premiere 3;# 📺 Esportes;PREMIERE 3 HD;associado;3;PREMIERE 3 HD;ID exato
-Premiere 4;# 📺 Esportes;PREMIERE 4 HD;associado;3;PREMIERE 4 HD;ID exato
-Premiere 5;# 📺 Esportes;PREMIERE 5 HD;associado;3;PREMIERE 5 HD;ID exato
-Premiere Clubes;# 📺 Esportes;PREMIERE CLUBES HD;associado;3;PREMIERE CLUBES HD;ID exato
+Premiere 2;# 📺 Esportes;PREMIERE 2 HD;sem grade confirmada;;;
+Premiere 3;# 📺 Esportes;PREMIERE 3 HD;sem grade confirmada;;;
+Premiere 4;# 📺 Esportes;PREMIERE 4 HD;sem grade confirmada;;;
+Premiere 5;# 📺 Esportes;PREMIERE 5 HD;sem grade confirmada;;;
+Premiere Clubes;# 📺 Esportes;PREMIERE CLUBES HD;associado;6;Premiere.Clubes.br;nome exato
 PT-  CANAL UOL;# 📺 Esportes;Canal UOL;sem grade confirmada;;;
 RACER Brasil;# 📺 Esportes;65a6818c7bdc8d0008457b21;associado;0;65a6818c7bdc8d0008457b21;ID Pluto na URL
 RACER Brasil (alternativo 1);# 📺 Esportes;65a6818c7bdc8d0008457b21.alt1;sem grade confirmada;;;
@@ -270,9 +270,9 @@ SCC TV;# 📺 Esportes;scctv.br;sem grade confirmada;;;
 SFT Combat;# 📺 Esportes;6660b636cb3ea10008429c6a;associado;0;6660b636cb3ea10008429c6a;ID Pluto na URL
 Sport en France;# 📺 Esportes;SportenFrance.fr;sem grade confirmada;;;
 Sports First TV;# 📺 Esportes;SportsFirstTV.us;sem grade confirmada;;;
-SporTV;# 📺 Esportes;sportv;associado;3;sportv;ID exato
-SporTV 2;# 📺 Esportes;sportv-2;associado;3;sportv-2;ID exato
-SporTV 3;# 📺 Esportes;sportv-3;associado;3;sportv-3;ID exato
+SporTV;# 📺 Esportes;sportv;associado;6;SporTV.br;ID exato
+SporTV 2;# 📺 Esportes;sportv-2;associado;6;SporTV.2.br;ID exato
+SporTV 3;# 📺 Esportes;sportv-3;associado;6;SporTV.3.br;ID exato
 SportyNet;# 📺 Esportes;68ee7a1c177d2e7dd453b5fa;associado;0;68ee7a1c177d2e7dd453b5fa;ID Pluto na URL
 TV Da Pesca;# 📺 Esportes;tvdapesca.br;sem grade confirmada;;;
 TV Jovem Total;# 📺 Esportes;tvjovemtotal.br;sem grade confirmada;;;
@@ -305,7 +305,7 @@ Pluto UFC (Alternativo 1);# 📺 Esportes;69a20556814d27f4ae630a92;associado;0;6
 RS Sports;# 📺 Esportes;borges.br.rssports;sem grade confirmada;;;
 RS Sports 2;# 📺 Esportes;borges.br.rssports2;sem grade confirmada;;;
 RS Sports 3;# 📺 Esportes;borges.br.rssports3;sem grade confirmada;;;
-XSports;# 📺 Esportes;borges.br.xsports;associado;3;Xsports;nome exato
+XSports;# 📺 Esportes;borges.br.xsports;sem grade confirmada;;;
 Alabama Weather Network;# 📺 Notícias;AlabamaWeatherNetwork.us;sem grade confirmada;;;
 Bloomberg TV;# 📺 Notícias;BLOOMBERG TV;sem grade confirmada;;;
 BM&C News;# 📺 Notícias;666c9c60a7efd40008f552f0;associado;0;666c9c60a7efd40008f552f0;ID Pluto na URL
@@ -359,10 +359,10 @@ RT en español;# 📺 Notícias;rtenespanol.br;sem grade confirmada;;;
 RTP Notícias;# 📺 Notícias;RTPNoticias.pt;associado;5;RTP.Notícias.HD.pt;nome exato
 RTP Notícias (alternativo 1);# 📺 Notícias;RTPNoticias.pt.alt1;associado;5;RTP.Notícias.HD.pt;nome exato
 RTV CANAL 38;# 📺 Notícias;rtvcanal38.br;sem grade confirmada;;;
-SBT News;# 📺 Notícias;SBTNews.br;associado;3;SBT News;nome exato
-SBT News (alternativo 1);# 📺 Notícias;SBTNews.br.alt1;associado;3;SBT News;nome exato
-SBT News (alternativo 2);# 📺 Notícias;SBTNews.br.alt2;associado;3;SBT News;nome exato
-SBT News (alternativo 3);# 📺 Notícias;SBTNews.br.alt3;associado;3;SBT News;nome exato
+SBT News;# 📺 Notícias;SBTNews.br;sem grade confirmada;;;
+SBT News (alternativo 1);# 📺 Notícias;SBTNews.br.alt1;sem grade confirmada;;;
+SBT News (alternativo 2);# 📺 Notícias;SBTNews.br.alt2;sem grade confirmada;;;
+SBT News (alternativo 3);# 📺 Notícias;SBTNews.br.alt3;sem grade confirmada;;;
 Tagesschau 24;# 📺 Notícias;tagesschau24.de;sem grade confirmada;;;
 Times Brasil;# 📺 Notícias;TimesBrasil.br;sem grade confirmada;;;
 Times Brasil | CNBC;# 📺 Notícias;679a973a97782f0008ff4bb6;associado;0;679a973a97782f0008ff4bb6;ID Pluto na URL
@@ -476,7 +476,7 @@ Telecine Cult;# 📺 Canais de Filmes;TelecineCult.br;associado;6;Telecine.Cult.
 Telecine Fun;# 📺 Canais de Filmes;TelecineFun.br;associado;6;Telecine.Fun.br;ID exato
 Telecine Premium;# 📺 Canais de Filmes;TelecinePremium.br;associado;6;Telecine.Premium.br;ID exato
 Telecine Touch;# 📺 Canais de Filmes;TelecineTouch.br;associado;6;Telecine.Touch.br;ID exato
-TNT;# 📺 Canais de Filmes;TNT HD;associado;3;TNT HD;ID exato
+TNT;# 📺 Canais de Filmes;TNT HD;associado;6;TNT.br;nome exato
 TOP MIX TV 04;# 📺 Canais de Filmes;topmixtv04.br;sem grade confirmada;;;
 tv cidade brasil;# 📺 Canais de Filmes;tvcidadebrasil.br;sem grade confirmada;;;
 Tv Explosãofm;# 📺 Canais de Filmes;tvexplosaofm.br;sem grade confirmada;;;
@@ -528,7 +528,7 @@ Charmed: Jovens Bruxas (alternativo 1);# 📺 Séries e novelas;67f9602ee173fa56
 CSI: Miami;# 📺 Séries e novelas;63eb9c5351f5d000085e8d7e;associado;0;63eb9c5351f5d000085e8d7e;ID Pluto na URL
 CSI: Miami (alternativo 1);# 📺 Séries e novelas;63eb9c5351f5d000085e8d7e.alt1;associado;0;63eb9c5351f5d000085e8d7e;ID Pluto na URL
 FilmRise Classic TV;# 📺 Séries e novelas;FilmRiseClassicTV.us;associado;9;plex.tv.FilmRise.Classic.TV.plex;nome exato
-Globoplay Novelas;# 📺 Séries e novelas;GloboplayNovelas.br;associado;3;globoplay-novelas;nome exato
+Globoplay Novelas;# 📺 Séries e novelas;GloboplayNovelas.br;sem grade confirmada;;;
 Grachi;# 📺 Séries e novelas;69c716efeac9a2720ebcaaff;associado;0;69c716efeac9a2720ebcaaff;ID Pluto na URL
 Grachi (alternativo 1);# 📺 Séries e novelas;69c716efeac9a2720ebcaaff.alt1;associado;0;69c716efeac9a2720ebcaaff;ID Pluto na URL
 HALLO! Dorama;# 📺 Séries e novelas;hallodorama.br;sem grade confirmada;;;
@@ -545,8 +545,8 @@ Kenan & Kel;# 📺 Séries e novelas;KenanKel.us@BR;associado;0;5ffcc5130fd98c00
 Kenan & Kel (alternativo 1);# 📺 Séries e novelas;KenanKel.us@BR.alt1;associado;0;5ffcc5130fd98c0007f2e216;ID Pluto na URL
 MacGyver;# 📺 Séries e novelas;MacGyver.us@BR;associado;0;63eb9dc84e83e70008abea92;ID Pluto na URL
 MacGyver (alternativo 1);# 📺 Séries e novelas;MacGyver.us@BR.alt1;associado;0;63eb9dc84e83e70008abea92;ID Pluto na URL
-Malhação Fast;# 📺 Séries e novelas;malhacao-fast;associado;3;malhacao-fast;ID exato
-Malhação Fast (alternativo 1);# 📺 Séries e novelas;malhacao-fast.alt1;associado;3;malhacao-fast;ID exato
+Malhação Fast;# 📺 Séries e novelas;malhacao-fast;sem grade confirmada;;;
+Malhação Fast (alternativo 1);# 📺 Séries e novelas;malhacao-fast.alt1;sem grade confirmada;;;
 MIAMI VICE E CONVIDADOS;# 📺 Séries e novelas;miamiviceeconvidados.br;sem grade confirmada;;;
 NCIS;# 📺 Séries e novelas;63eb9fdda995710008991c54;associado;0;63eb9fdda995710008991c54;ID Pluto na URL
 NCIS (alternativo 1);# 📺 Séries e novelas;63eb9fdda995710008991c54.alt1;associado;0;63eb9fdda995710008991c54;ID Pluto na URL
@@ -689,7 +689,7 @@ Auge TV;# 📺 Documentários e educação;augetv.br;sem grade confirmada;;;
 Bem Mais TV;# 📺 Documentários e educação;bemmaistv.br;sem grade confirmada;;;
 Canal Educação;# 📺 Documentários e educação;CanalEducacao.br;sem grade confirmada;;;
 Canal FDR;# 📺 Documentários e educação;CanalFDR.br;sem grade confirmada;;;
-CANAL FUTURA;# 📺 Documentários e educação;futura;associado;3;futura;ID exato
+CANAL FUTURA;# 📺 Documentários e educação;futura;associado;6;Futura.br;ID exato
 Canal Libras;# 📺 Documentários e educação;CanalLibras.br;sem grade confirmada;;;
 Canal Saúde;# 📺 Documentários e educação;CanalSaude.br;sem grade confirmada;;;
 Caçadores de Óvnis;# 📺 Documentários e educação;656e2a10954b020008ed167c;associado;0;656e2a10954b020008ed167c;ID Pluto na URL
@@ -914,7 +914,7 @@ Pluto TV Negócio Fechado;# 📺 Estilo de vida e gastronomia;64ad7394798def0008
 Pluto TV Paisagens por Stingray;# 📺 Estilo de vida e gastronomia;604a8dedbca75b0007b1c753;associado;0;604a8dedbca75b0007b1c753;ID Pluto na URL
 Pluto TV Viagens;# 📺 Estilo de vida e gastronomia;5f32d432d612e50007e56133;associado;0;5f32d432d612e50007e56133;ID Pluto na URL
 Pluto TV Vida Real;# 📺 Estilo de vida e gastronomia;5f32d4d9ec194100070c7449;associado;0;5f32d4d9ec194100070c7449;ID Pluto na URL
-Receitas Fast;# 📺 Estilo de vida e gastronomia;receitas-fast;associado;3;receitas-fast;ID exato
+Receitas Fast;# 📺 Estilo de vida e gastronomia;receitas-fast;sem grade confirmada;;;
 Salon Line;# 📺 Estilo de vida e gastronomia;66a7d0e0cd0d310008448610;associado;0;66a7d0e0cd0d310008448610;ID Pluto na URL
 Sony One Shark Tank Brasil;# 📺 Estilo de vida e gastronomia;6647c0b91050b60008390de4;associado;0;6647c0b91050b60008390de4;ID Pluto na URL
 Sony One Shark Tank Brasil (alternativo 1);# 📺 Estilo de vida e gastronomia;6647c0b91050b60008390de4.alt1;sem grade confirmada;;;
@@ -1027,8 +1027,8 @@ Maná Igreja Online;# 📺 Religiosos;ManaIgrejaOnline.pt;sem grade confirmada;;
 Nuevo Tiempo;# 📺 Religiosos;NuevoTiempo.br;sem grade confirmada;;;
 Plenitude TV;# 📺 Religiosos;PlenitudeTV.br;sem grade confirmada;;;
 Rede Boas Novas;# 📺 Religiosos;redeboasnovas.br;sem grade confirmada;;;
-Rede Gospel;# 📺 Religiosos;RedeGospel.br;associado;3;REDE GOSPEL;nome exato
-Rede Gospel (alternativo 1);# 📺 Religiosos;RedeGospel.br.alt1;associado;3;REDE GOSPEL;nome exato
+Rede Gospel;# 📺 Religiosos;RedeGospel.br;sem grade confirmada;;;
+Rede Gospel (alternativo 1);# 📺 Religiosos;RedeGospel.br.alt1;sem grade confirmada;;;
 Rede Impacto Gospel TV;# 📺 Religiosos;RedeImpactoGospelTV.br;sem grade confirmada;;;
 Rede Mais Família;# 📺 Religiosos;rede.familia.br;sem grade confirmada;;;
 Rede Super;# 📺 Religiosos;redesuper.br;sem grade confirmada;;;
@@ -1046,7 +1046,7 @@ TV Aparecida (alternativo 1);# 📺 Religiosos;TVAparecida.br.alt1;sem grade con
 TV Apóstolos;# 📺 Religiosos;tvapostolos.br;sem grade confirmada;;;
 TV Ave Maria;# 📺 Religiosos;tvavemaria.br;sem grade confirmada;;;
 TV Brasil Angola;# 📺 Religiosos;tvbrasilangola.br;sem grade confirmada;;;
-TV Canção Nova;# 📺 Religiosos;Canção Nova;associado;3;Canção Nova;ID exato
+TV Canção Nova;# 📺 Religiosos;Canção Nova;sem grade confirmada;;;
 TV CONEXÃO CELESTIAL;# 📺 Religiosos;tvconexaocelestial.br;sem grade confirmada;;;
 TV Cristo Vive;# 📺 Religiosos;tvcristovive.br;sem grade confirmada;;;
 TV Cristo Vive (alternativo 1);# 📺 Religiosos;tvcristovive.br.alt1;sem grade confirmada;;;
@@ -1065,9 +1065,9 @@ TV Manancial;# 📺 Religiosos;tvmanancial.br;sem grade confirmada;;;
 TV Maná 1;# 📺 Religiosos;TVMana1.pt;sem grade confirmada;;;
 TV Maná 2;# 📺 Religiosos;TVMana2.pt;sem grade confirmada;;;
 TV Maná Brasil;# 📺 Religiosos;TVManaBrasil.pt;sem grade confirmada;;;
-TV Novo Tempo;# 📺 Religiosos;TVNovoTempo.br;associado;3;TV Novo Tempo;nome exato
-TV Novo Tempo (alternativo 1);# 📺 Religiosos;TVNovoTempo.br.alt1;associado;3;TV Novo Tempo;nome exato
-TV Novo Tempo (alternativo 2);# 📺 Religiosos;TVNovoTempo.br.alt2;associado;3;TV Novo Tempo;nome exato
+TV Novo Tempo;# 📺 Religiosos;TVNovoTempo.br;sem grade confirmada;;;
+TV Novo Tempo (alternativo 1);# 📺 Religiosos;TVNovoTempo.br.alt1;sem grade confirmada;;;
+TV Novo Tempo (alternativo 2);# 📺 Religiosos;TVNovoTempo.br.alt2;sem grade confirmada;;;
 TV OURO NEGRO;# 📺 Religiosos;tvouronegro.br;sem grade confirmada;;;
 TV Padre Cícero;# 📺 Religiosos;TVPadreCicero.br;sem grade confirmada;;;
 TV Pai Eterno;# 📺 Religiosos;TVPaiEterno.br;sem grade confirmada;;;
