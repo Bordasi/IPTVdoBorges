@@ -1,0 +1,48 @@
+name: Auditoria final de integridade
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/auditoria-final.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir estrutura e EPG
+        run: |
+          python - <<'PY'
+          import re, json, collections, pathlib, xml.etree.ElementTree as ET
+          grupos = collections.Counter()
+          faltam_logo = []
+          faltam_epg = []
+          ids = {e.get('id') for e in ET.parse('epg.xml').getroot().findall('channel')}
+          total = 0
+          with open('IPTVBorges.m3u', encoding='utf-8-sig') as f:
+              assert f.readline().startswith('#EXTM3U')
+              for line in f:
+                  if not line.startswith('#EXTINF:'):
+                      continue
+                  total += 1
+                  attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
+                  grupo = attrs.get('group-title', '')
+                  grupos[grupo] += 1
+                  if grupo.startswith('#'):
+                      nome = attrs.get('tvg-name') or line.rsplit(',',1)[-1].strip()
+                      if not attrs.get('tvg-logo'):
+                          faltam_logo.append(nome)
+                      if attrs.get('tvg-id') not in ids:
+                          faltam_epg.append(nome)
+          assert total > 0
+          rel = dict(total=total, grupos=dict(grupos), sem_logo=faltam_logo, sem_correspondencia_epg=faltam_epg)
+          pathlib.Path('auditoria-integridade.json').write_text(json.dumps(rel, ensure_ascii=False, indent=2), encoding='utf-8')
+          print('Registros:', total, '| Sem logo:', len(faltam_logo), '| Sem correspondencia EPG:', len(faltam_epg))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: auditoria-integridade
+          path: auditoria-integridade.json
