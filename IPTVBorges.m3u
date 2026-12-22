@@ -2267,6 +2267,130 @@ https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/DiaEstudio/Dia_TV_BR/Dia_TV.m3u8
 https://cc-codg0y3nex6h2.akamaized.net/ogc/whepl/whepl.m3u8
 #EXTINF:-1 tvg-id="borges.br.manualdomundo" tvg-name="Manual do Mundo" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/b3f25a6da9ad41e9226ceb54.png" tvg-country="BR" group-title="# 📺 Podcasts",Manual do Mundo
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Offgrid/Manual_do_Mundo_BR/Manual_do_Mundo.m3u8
+#EXTINF:-1 tvg-id="xtremetv.br" tvg-name="Xtreme TV (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/a4f9dc2498ca42f360b19a31.png" group-title="# 📺 Infantil e animação",Xtreme TV (alternativo 1)
+https://video11.logicahost.com.br/xtremetv/xtremetv/main_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Jovem Pan" tvg-logo="" group-title="# 📺 Notícias",TV Jovem Pan
+https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Band News" tvg-logo="" group-title="# 📺 Notícias",Band News
+https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="Runtime Ação (alternativo 3)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/e6be5be9807722092b8c89a6.png" group-title="# 📺 Canais de Filmes",Runtime Ação (alternativo 3)
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/35cdcae4f4ccc2d1a61fd8c2.png" group-title="# 📺 TV regional e afiliadas",ISTV (alternativo 1)
+https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/90205d9e31bc12d7e45a5641.png" group-title="# 📺 Notícias",Record News (alternativo 1)
+https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Tropical (Rede Record RN)" tvg-logo="" group-title="# 📺 TV regional e afiliadas",TV Tropical (Rede Record RN)
+https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/main_stream.m3u8
+#EXTINF:-1 tvg-id="Cazé TV" tvg-name="CazéTV (alternativo 3)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/a0c1864a83655d6c180723d0.png" group-title="# 📺 Esportes",CazéTV (alternativo 3)
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/480p-cc/index.m3u8
+#EXTINF:-1 tvg-id="borges.br.canalgoat" tvg-name="Canal GOAT (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/1373f5545a9e922e14a80ade.png" group-title="# 📺 Esportes",Canal GOAT (alternativo 1)
+https://cng-cngt.otteravision.com/cng/cngt/cngt_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RS Play" tvg-logo="" group-title="# 📺 TV regional e afiliadas",RS Play
+https://tv03.zas.media:1936/rsplay/rsplay/chunklist_w165808122.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Amplitude (Rede Record MT)" tvg-logo="" group-title="# 📺 TV regional e afiliadas",TV Amplitude (Rede Record MT)
+https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RedeTV+" tvg-logo="" group-title="# 📺 TV regional e afiliadas",RedeTV+
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Unique Sports 1" tvg-logo="" group-title="# 📺 Esportes",Unique Sports 1
+https://pop2.uniquetv.com.br/hls/uniquesports1.m3u8
+#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-name="SFT Combat (alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d11bee80c9e48ac24962d928.png" group-title="# 📺 Esportes",SFT Combat (alternativo 2)
+https://hrm-sftc.otteravision.com/hrm/sftc/sftc_720p_high.m3u8
+#EXTINF:-1 tvg-id="borges.br.rssports" tvg-name="RS Sports (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/b79f8b3670e1b15c0da9eb36.png" group-title="# 📺 Esportes",RS Sports (alternativo 1)
+https://video03.logicahost.com.br/rssports5/rssports5/main_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RS News Sports 4" tvg-logo="" group-title="# 📺 Esportes",RS News Sports 4
+https://video03.logicahost.com.br/rssports4/rssports4/main_stream.m3u8
+#EXTINF:-1 tvg-id="tvdiariodosertao.br" tvg-name="TV Diário do Sertão (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d039cc001307298d0dd44cc4.png" group-title="# 📺 Variedades e entretenimento",TV Diário do Sertão (alternativo 1)
+https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/chunklist_w1122371204.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Drive Channel TV" tvg-logo="" group-title="# 📺 TV regional e afiliadas",Drive Channel TV
+https://stmv1.voxplayer.com.br/drivechannel/drivechannel/chunklist_w1469385210.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Cidade 10" tvg-logo="" group-title="# 📺 TV regional e afiliadas",TV Cidade 10
+https://video10.logicahost.com.br/tvcidade10/tvcidade10/chunklist_w1254269610.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LivreTV" tvg-logo="" group-title="# 📺 TV regional e afiliadas",LivreTV
+https://video02.logicahost.com.br/livretv/livretv/main_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Show de Bola" tvg-logo="" group-title="# 📺 Esportes",TV Show de Bola
+https://stmv1.srvsite.com/showdebola/showdebola/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GLN TV" tvg-logo="" group-title="# 📺 TV regional e afiliadas",GLN TV
+https://stmv2.srvsh.com.br/gerson8874/gerson8874/chunklist_w597014401.m3u8
+#EXTINF:-1 tvg-id="Runtime.br" tvg-name="Runtime (alternativo 4)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/741bfe69e334369a47a3cbfa.png" group-title="# 📺 Canais de Filmes",Runtime (alternativo 4)
+https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura (alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/2e68b042b90743f7782673c2.png" group-title="# 📺 TV aberta nacional",TV Cultura (alternativo 2)
+https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8?vhost=player-tvcultura.stream.uol.com.br
+#EXTINF:-1 tvg-id="" tvg-name="Canal 2 - TV Nova Juarez" tvg-logo="" group-title="# 📺 TV regional e afiliadas",Canal 2 - TV Nova Juarez
+https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Grjngo" tvg-logo="" group-title="# 📺 Canais de Filmes",Grjngo
+https://amogonetworx-grjngo-1-eu.plex.wurl.tv/2000.m3u8
+#EXTINF:-1 tvg-id="65a6818c7bdc8d0008457b21" tvg-name="RACER Brasil (alternativo 3)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/3fe7bec31d2fe833b5a3d488.png" group-title="# 📺 Esportes",RACER Brasil (alternativo 3)
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist1080.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rádio Esportes Brasilia" tvg-logo="" group-title="# 📺 Esportes",Rádio Esportes Brasilia
+https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8
+#EXTINF:-1 tvg-id="fueltv.br" tvg-name="FUEL TV (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/fe7d8b46bdced7ff85d36a91.png" group-title="# 📺 Esportes",FUEL TV (alternativo 1)
+https://amg01074-fueltv-fueltvbr-samsungbr-s1bib.amagi.tv/playlist/amg01074-fueltv-fueltvbr-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="681ba2ad93d3d19bcab47433" tvg-name="NatureTime (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/a0650be54f126e93bb5a0360.png" group-title="# 📺 Documentários e educação",NatureTime (alternativo 1)
+https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil (alternativo 2)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/557037ed20ea4bb115f456b7.png" group-title="# 📺 Notícias",CNN Brasil (alternativo 2)
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hardcore Pawn" tvg-logo="" group-title="# 📺 Variedades e entretenimento",Hardcore Pawn
+https://amg00627-amg00627c47-plex-international-8092.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/448daf5577005fd9b29b1789.png" group-title="# 📺 Agro e negócios rurais",Canal Rural (alternativo 1)
+http://186.219.52.187/canal_rural/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoverychannelbr" tvg-name="Discovery Channel (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/484d386a822d964b2499656e.png" group-title="# 📺 Documentários e educação",Discovery Channel (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoveryhdtheaterbr" tvg-name="Discovery Theater (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/173f5f776da133207a749f2e.png" group-title="# 📺 Documentários e educação",Discovery Theater (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_THEATER/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoverykidsbr" tvg-name="Discovery Kids (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/f5fb6d0bcf777e5f87aafefa.png" group-title="# 📺 Infantil e animação",Discovery Kids (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_KIDS/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoveryturbobr" tvg-name="Discovery Turbo (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/32dba4bdb1c2faa750a37db6.png" group-title="# 📺 Variedades e entretenimento",Discovery Turbo (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoveryworldbr" tvg-name="Discovery World (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/39d79a12b58448684fce020b.png" group-title="# 📺 Documentários e educação",Discovery World (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_WORLD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rede Vida" tvg-logo="" group-title="# 📺 TV regional e afiliadas",Rede Vida
+https://cdn-6.nxplay.com.br/REDE_VIDA/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel (alternativo 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="# 📺 Séries e novelas",Sony Channel (alternativo 1)
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET" tvg-logo="" group-title="# 📺 Documentários e educação",ANIMAL PLANET
+https://cdn-6.nxplay.com.br/ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-id="borges.6.discoverysciencebr" tvg-name="Discovery Science (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/879add4bd697152c1016f4b8.png" group-title="# 📺 Documentários e educação",Discovery Science (alternativo 1)
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Adult Swin" tvg-logo="" group-title="# 📺 TV regional e afiliadas",Adult Swin
+https://cdn-6.nxplay.com.br/ADULT_SWIN/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Novelas" tvg-logo="" group-title="# 📺 Variedades e entretenimento",TNT Novelas
+https://cdn-6.nxplay.com.br/TNT_NOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Séries" tvg-logo="" group-title="# 📺 Variedades e entretenimento",TNT Séries
+https://cdn-6.nxplay.com.br/TNT_SERIES/index.m3u8
+#EXTINF:-1 tvg-id="Warner.Channel.br" tvg-name="Warner Channel (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/b3c438014939d2d13e7041bf.png" group-title="# 📺 Canais de Filmes",Warner Channel (alternativo 1)
+https://cdn-6.nxplay.com.br/WARNER_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2 (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/6e629f793b4226db421c3b83.png" group-title="# 📺 Esportes",ESPN 2 (alternativo 1)
+https://cdn-6.nxplay.com.br/ESPN_2/index.m3u8
+#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3 (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d1facb55b6ee0f0de507a1dd.png" group-title="# 📺 Esportes",ESPN 3 (alternativo 1)
+https://cdn-6.nxplay.com.br/ESPN_3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="" group-title="# 📺 Esportes",ESPN 6
+https://cdn-6.nxplay.com.br/ESPN_6/index.m3u8
+#EXTINF:-1 tvg-id="gptv.br" tvg-name="GPTV (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/5c80ab28be5b3d10333571f0.png" group-title="# 📺 Esportes",GPTV (alternativo 1)
+https://cdn-6.nxplay.com.br/GPTV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony Movies" tvg-logo="" group-title="# 📺 Canais de Filmes",Sony Movies
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="desimpedidos.br" tvg-name="Desimpedidos (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/d1652d277d35b22c156aab0e.png" group-title="# 📺 Esportes",Desimpedidos (alternativo 1)
+https://cdn-6.nxplay.com.br/DESIMPEDIDOS/index.m3u8
+#EXTINF:-1 tvg-id="hallomovies.br" tvg-name="HALLO! Movies (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/180057c190a6d383483b6126.png" group-title="# 📺 Canais de Filmes",HALLO! Movies (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLOMOVIES/index.m3u8
+#EXTINF:-1 tvg-id="halloseries.br" tvg-name="HALLO! Séries (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/97520aeb817d219a33dc1824.png" group-title="# 📺 Séries e novelas",HALLO! Séries (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLOSERIES/index.m3u8
+#EXTINF:-1 tvg-id="hallomusic.br" tvg-name="HALLO! Music (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/ce8d0d1d9251c15e720ec660.png" group-title="# 📺 Música e rádio",HALLO! Music (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLOMUSIC/index.m3u8
+#EXTINF:-1 tvg-id="halloclassic.br" tvg-name="HALLO! Classic (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/553aff6145f2a9d795703231.png" group-title="# 📺 Canais de Filmes",HALLO! Classic (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLOCLASSIC/index.m3u8
+#EXTINF:-1 tvg-id="hallodoc.br" tvg-name="HALLO! Doc (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/b0818124ea62f04937b6e82b.png" group-title="# 📺 Documentários e educação",HALLO! Doc (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLODOC/index.m3u8
+#EXTINF:-1 tvg-id="hallodorama.br" tvg-name="HALLO! Dorama (alternativo 1)" tvg-logo="https://raw.githubusercontent.com/Bordasi/IPTVdoBorges/main/logos/45a0095b044fdcbe63f830fa.png" group-title="# 📺 Séries e novelas",HALLO! Dorama (alternativo 1)
+https://cdn-6.nxplay.com.br/HALLODORAMA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HTO Filmes" tvg-logo="" group-title="# 📺 Canais de Filmes",HTO Filmes
+https://cdn-6.nxplay.com.br/HTO_FILMES/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HTO Nitro" tvg-logo="" group-title="# 📺 Variedades e entretenimento",HTO Nitro
+https://cdn-6.nxplay.com.br/HTO_NITRO/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HTO" tvg-logo="" group-title="# 📺 Variedades e entretenimento",HTO
+https://cdn-6.nxplay.com.br/HTO_TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony One Shark Tank" tvg-logo="" group-title="# 📺 Variedades e entretenimento",Sony One Shark Tank
+https://spt-sonyonesharktankbrasil-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-name="A Casa da Armadilha" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1sUHYBO8heFYs0ni1bE8K3ioFq.jpg" group-title="$ 🎥 Lançamentos",A Casa da Armadilha
 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/124.mp4
 #EXTINF:-1 tvg-name="A Carta de Natal" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kU9HRH9WLoFc6GQNyYsNzkaVns2.jpg" group-title="$ 🎥 Lançamentos",A Carta de Natal
