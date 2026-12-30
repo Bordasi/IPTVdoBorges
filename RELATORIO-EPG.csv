@@ -412,9 +412,9 @@ HALLO! Movies 2;# 📺 Canais de Filmes;hallomovies2.br;sem grade confirmada;;;
 HBO 2;# 📺 Canais de Filmes;HBO.2.br;associado;6;HBO.2.br;ID exato
 HBO Family;# 📺 Canais de Filmes;HBO.Family.br;associado;6;HBO.Family.br;ID exato
 HBO Mundi;# 📺 Canais de Filmes;HBO Mundi Brazil;associado;7;São.Paulo/SP..HBO.MUNDI.HD.br;alias de emissora brasileira
-HBO Pop;# 📺 Canais de Filmes;HBO POP Brazil;sem grade confirmada;;;
+HBO Pop;# 📺 Canais de Filmes;HBO POP Brazil;associado;7;São.Paulo/SP..HBO.POP.HD.br;alias de emissora brasileira
 HBO Signature;# 📺 Canais de Filmes;HBO.Signature.br;associado;6;HBO.Signature.br;ID exato
-HBO Xtreme;# 📺 Canais de Filmes;HBO Xtreme Brazil;sem grade confirmada;;;
+HBO Xtreme;# 📺 Canais de Filmes;HBO Xtreme Brazil;associado;7;São.Paulo/SP..HBO.Xtreme.HD.br;alias de emissora brasileira
 HBO+;# 📺 Canais de Filmes;HBO+.br;associado;7;HBO+.br;ID exato
 Kuriakos Cine;# 📺 Canais de Filmes;KuriakosCine.pt;sem grade confirmada;;;
 Magnificent Movies Network;# 📺 Canais de Filmes;MagnificentMoviesNetwork.us;sem grade confirmada;;;
@@ -598,7 +598,7 @@ Bob Esponja Calça Quadrada;# 📺 Infantil e animação;62545c0b002f4b0007688b6
 Bob Esponja Calça Quadrada (alternativo 1);# 📺 Infantil e animação;62545c0b002f4b0007688b61.alt1;associado;0;62545c0b002f4b0007688b61;ID Pluto na URL
 Boruto: Naruto Next Generations;# 📺 Infantil e animação;656f389c3944b60008e5bdab;associado;0;656f389c3944b60008e5bdab;ID Pluto na URL
 Cartoon Network;# 📺 Infantil e animação;CartoonNetwork.br;associado;6;Cartoon.Network.br;ID exato
-Cartoonito;# 📺 Infantil e animação;São.Paulo/SP..cartoonito.br;sem grade confirmada;;;
+Cartoonito;# 📺 Infantil e animação;São.Paulo/SP..cartoonito.br;associado;7;São.Paulo/SP..cartoonito.br;ID exato
 Clouding TV;# 📺 Infantil e animação;cloudingtv.br;sem grade confirmada;;;
 Cocoricó;# 📺 Infantil e animação;62d969fd8451a30007f0fd94;associado;0;62d969fd8451a30007f0fd94;ID Pluto na URL
 Cocoricó (alternativo 1);# 📺 Infantil e animação;62d969fd8451a30007f0fd94.alt1;associado;0;62d969fd8451a30007f0fd94;ID Pluto na URL
@@ -1098,7 +1098,7 @@ Agro Canal;# 📺 Agro e negócios rurais;AgroCanal.br;sem grade confirmada;;;
 Agro Canal (alternativo 1);# 📺 Agro e negócios rurais;AgroCanal.br.alt1;sem grade confirmada;;;
 Agro Plus;# 📺 Agro e negócios rurais;agroplus.br;sem grade confirmada;;;
 AgroBrasil TV;# 📺 Agro e negócios rurais;AgroBrasilTV.br;sem grade confirmada;;;
-AgroMais;# 📺 Agro e negócios rurais;São.Paulo/SP..Agro.Mais.br;sem grade confirmada;;;
+AgroMais;# 📺 Agro e negócios rurais;São.Paulo/SP..Agro.Mais.br;associado;7;São.Paulo/SP..Agro.Mais.br;ID exato
 Canal do Boi;# 📺 Agro e negócios rurais;CanaldoBoi.br;associado;6;Canal.do.Boi.br;ID exato
 Canal do Criador;# 📺 Agro e negócios rurais;CanaldoCriador.br;sem grade confirmada;;;
 Canal Rural;# 📺 Agro e negócios rurais;CanalRural.br;associado;6;Canal.Rural.br;ID exato
