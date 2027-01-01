@@ -5,9 +5,9 @@ Band (alternativo 2);# 📺 TV aberta nacional;Band.br.alt2;associado;6;Band.br;
 NGT;# 📺 TV aberta nacional;ngt.br;sem grade confirmada;;;
 NGT (alternativo 1);# 📺 TV aberta nacional;ngt.br.alt1;sem grade confirmada;;;
 Record;# 📺 TV aberta nacional;Record.br;sem grade confirmada;;;
-Rede Brasil;# 📺 TV aberta nacional;RedeBrasil.br;associado;7;Rede.Brasil.HD.br;nome exato
-Rede Brasil (alternativo 1);# 📺 TV aberta nacional;RedeBrasil.br.alt1;associado;7;Rede.Brasil.HD.br;nome exato
-Rede Brasil (alternativo 2);# 📺 TV aberta nacional;RedeBrasil.br.alt2;associado;7;Rede.Brasil.HD.br;nome exato
+Rede Brasil;# 📺 TV aberta nacional;RedeBrasil.br;associado;3;Rede Brasil HD;nome exato
+Rede Brasil (alternativo 1);# 📺 TV aberta nacional;RedeBrasil.br.alt1;associado;3;Rede Brasil HD;nome exato
+Rede Brasil (alternativo 2);# 📺 TV aberta nacional;RedeBrasil.br.alt2;associado;3;Rede Brasil HD;nome exato
 Rede NGT;# 📺 TV aberta nacional;RedeNGT.br;sem grade confirmada;;;
 RedeTV! (alternativo 1);# 📺 TV aberta nacional;RedeTVAlternativo.br.alt1;associado;6;Rede.TV.br;nome exato
 RedeTV! (alternativo);# 📺 TV aberta nacional;RedeTVAlternativo.br;associado;6;Rede.TV.br;nome exato
@@ -482,7 +482,7 @@ tv cidade brasil;# 📺 Canais de Filmes;tvcidadebrasil.br;sem grade confirmada;
 Tv Explosãofm;# 📺 Canais de Filmes;tvexplosaofm.br;sem grade confirmada;;;
 TV GALLO;# 📺 Canais de Filmes;tvgallo.br;sem grade confirmada;;;
 TV MZ;# 📺 Canais de Filmes;tvmz.br;sem grade confirmada;;;
-TV Sonata;# 📺 Canais de Filmes;tvsonata.br;associado;soul;soul.105;nome exato
+TV Sonata;# 📺 Canais de Filmes;tvsonata.br;sem grade confirmada;;;
 TVS Classic Movies;# 📺 Canais de Filmes;TVSClassicMovies.us;sem grade confirmada;;;
 TVS Drive In Movie;# 📺 Canais de Filmes;TVSDriveInMovie.us;sem grade confirmada;;;
 TVS Film Noir Network;# 📺 Canais de Filmes;TVSFilmNoirNetwork.us;sem grade confirmada;;;
@@ -924,7 +924,7 @@ Tastemade Casa;# 📺 Estilo de vida e gastronomia;68b88821e542386ab0bf5bef;asso
 Tastemade Viagem;# 📺 Estilo de vida e gastronomia;68b8875777201ec428d9eaa5;associado;0;68b8875777201ec428d9eaa5;ID Pluto na URL
 Tempero de Fim de Ano;# 📺 Estilo de vida e gastronomia;68d193184251718916945fb7;associado;0;68d193184251718916945fb7;ID Pluto na URL
 Travel Plus;# 📺 Estilo de vida e gastronomia;travelplus.br;sem grade confirmada;;;
-TV+Pet;# 📺 Estilo de vida e gastronomia;TVPlusPet.br;associado;soul;soul.284;nome exato
+TV+Pet;# 📺 Estilo de vida e gastronomia;TVPlusPet.br;sem grade confirmada;;;
 Urban Travel;# 📺 Estilo de vida e gastronomia;urbantravel.br;sem grade confirmada;;;
 Adria Music Television;# 📺 Música e rádio;AdriaMusicTelevision.de;sem grade confirmada;;;
 AGITOMAX;# 📺 Música e rádio;agitomax.br;sem grade confirmada;;;
@@ -1040,7 +1040,7 @@ Semear TV;# 📺 Religiosos;semeartv.br;sem grade confirmada;;;
 TopMix TV;# 📺 Religiosos;topmixtv.br;sem grade confirmada;;;
 TV ADORADOR GOSPEL;# 📺 Religiosos;tvadoradorgospel.br;sem grade confirmada;;;
 Tv Adorando Jesus;# 📺 Religiosos;tvadorandojesus.br;sem grade confirmada;;;
-Tv Adorar;# 📺 Religiosos;tvadorar.br;associado;soul;soul.236;nome exato
+Tv Adorar;# 📺 Religiosos;tvadorar.br;sem grade confirmada;;;
 TV Aparecida;# 📺 Religiosos;TVAparecida.br;sem grade confirmada;;;
 TV Aparecida (alternativo 1);# 📺 Religiosos;TVAparecida.br.alt1;sem grade confirmada;;;
 TV Apóstolos;# 📺 Religiosos;tvapostolos.br;sem grade confirmada;;;
