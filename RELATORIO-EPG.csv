@@ -5,9 +5,9 @@ Band (alternativo 2);# 📺 TV aberta nacional;Band.br.alt2;associado;6;Band.br;
 NGT;# 📺 TV aberta nacional;ngt.br;sem grade confirmada;;;
 NGT (alternativo 1);# 📺 TV aberta nacional;ngt.br.alt1;sem grade confirmada;;;
 Record;# 📺 TV aberta nacional;Record.br;sem grade confirmada;;;
-Rede Brasil;# 📺 TV aberta nacional;RedeBrasil.br;associado;7;Rede.Brasil.HD.br;nome exato
-Rede Brasil (alternativo 1);# 📺 TV aberta nacional;RedeBrasil.br.alt1;associado;7;Rede.Brasil.HD.br;nome exato
-Rede Brasil (alternativo 2);# 📺 TV aberta nacional;RedeBrasil.br.alt2;associado;7;Rede.Brasil.HD.br;nome exato
+Rede Brasil;# 📺 TV aberta nacional;RedeBrasil.br;associado;3;Rede Brasil HD;nome exato
+Rede Brasil (alternativo 1);# 📺 TV aberta nacional;RedeBrasil.br.alt1;associado;3;Rede Brasil HD;nome exato
+Rede Brasil (alternativo 2);# 📺 TV aberta nacional;RedeBrasil.br.alt2;associado;3;Rede Brasil HD;nome exato
 Rede NGT;# 📺 TV aberta nacional;RedeNGT.br;sem grade confirmada;;;
 RedeTV! (alternativo 1);# 📺 TV aberta nacional;RedeTVAlternativo.br.alt1;associado;6;Rede.TV.br;nome exato
 RedeTV! (alternativo);# 📺 TV aberta nacional;RedeTVAlternativo.br;associado;6;Rede.TV.br;nome exato
@@ -605,7 +605,7 @@ Cocoricó (alternativo 1);# 📺 Infantil e animação;62d969fd8451a30007f0fd94.
 D.P.A;# 📺 Infantil e animação;dpa.br;sem grade confirmada;;;
 Death Note;# 📺 Infantil e animação;625464a945b6a200079257d1;associado;0;625464a945b6a200079257d1;ID Pluto na URL
 Death Note (alternativo 1);# 📺 Infantil e animação;625464a945b6a200079257d1.alt1;associado;0;625464a945b6a200079257d1;ID Pluto na URL
-DM Kids TV;# 📺 Infantil e animação;dmkidstv.br;associado;soul;soul.247;nome exato
+DM Kids TV;# 📺 Infantil e animação;dmkidstv.br;sem grade confirmada;;;
 Dora A Aventureira;# 📺 Infantil e animação;656e28dd57fe4a0008819c3d;associado;0;656e28dd57fe4a0008819c3d;ID Pluto na URL
 Dora A Aventureira (alternativo 1);# 📺 Infantil e animação;656e28dd57fe4a0008819c3d.alt1;associado;0;656e28dd57fe4a0008819c3d;ID Pluto na URL
 Fox Kids;# 📺 Infantil e animação;foxkids.br;sem grade confirmada;;;
